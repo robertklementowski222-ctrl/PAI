@@ -33,6 +33,7 @@ header{
 
 #tytul{
     grid-area: tytul;
+    text-align: left;
 }
 
 nav{
